@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<form method="POST">
+    {% csrf_token %}
+    <input type="text" name="user_input">
+    <button type="submit">提交处理</button>
+</form>
+
+<!-- 自动显示消息 -->
+{% if messages %}
+    <div style="color:blue; font-size:20px;">
+        {% for message in messages %}
+            {{ message }}
+        {% endfor %}
+    </div>
+{% endif %}
+{% endblock %}
