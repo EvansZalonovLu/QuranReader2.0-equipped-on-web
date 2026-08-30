@@ -4,7 +4,7 @@ import streamlit as st
 import os
 from openai import OpenAI
 client = OpenAI(
-    api_key="sk-1dd8fb865ae84deb844b2f48ca95fdde",  
+    api_key="sk-1dd*****************************",  
     base_url="https://api.deepseek.com")
 FILE_PATH = os.path.join(os.path.dirname(__file__), 'quran.txt')#"quran.txt" 
 
