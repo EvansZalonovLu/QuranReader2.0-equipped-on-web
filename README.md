@@ -1,4 +1,5 @@
 # QuranReader 2.0 (Web)
+![Uploading 2a84170ad88a54369b68a544fe21b86e.png…]()
 
 A web-based intelligent Quran Q&A assistant powered by **Django + DeepSeek AI**.
 
