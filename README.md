@@ -8,8 +8,6 @@ Users can ask questions related to the Quran. The system searches the Chinese tr
 
 ---
 
-## English
-
 ### ✨ Features
 
 - 📖 Built-in complete Chinese translation of the Quran (Ma Jian translation, King Fahd Complex for the Printing of the Holy Quran)
